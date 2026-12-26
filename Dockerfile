@@ -1,8 +1,8 @@
 FROM docker.io/python:3-alpine
 
-RUN apk add --no-cache git sudo wget && \
-    git clone https://github.com/StevenBlack/hosts.git && \
-    wget -q -O hosts/myhosts https://raw.githubusercontent.com/johiy/gh/master/hosts 
+RUN apk add --no-cache git sudo wget \
+    && git clone https://github.com/StevenBlack/hosts.git \
+    && wget -q -O hosts/myhosts https://raw.githubusercontent.com/johiy/gh/master/hosts 
 	
 COPY blacklist /hosts
 COPY build /hosts/build
