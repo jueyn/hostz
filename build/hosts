@@ -3,7 +3,7 @@
 # This hosts file is a merged collection of hosts from reputable sources,
 # with a dash of crowd sourcing via GitHub
 #
-# Date: 25 December 2026 21:48:54 (UTC)
+# Date: 26 December 2026 07:55:14 (UTC)
 # Extensions added to this file: fakenews, gambling, social
 # Number of unique domains: 400,192
 #
@@ -27,8 +27,8 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ff02::3 ip6-allhosts
 0.0.0.0 0.0.0.0
-127.0.1.1 045aac1be267
-127.0.0.53 045aac1be267
+127.0.1.1 5b16cd339585
+127.0.0.53 5b16cd339585
 
 # GitHubHosts Start
 
